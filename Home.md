@@ -1,4 +1,4 @@
-Documentação do projeto **TEAjudo**: 
+# Documentação do projeto **TEAjudo**: 
 
 *  [**Glossário** (GL)](Glossario/GL/*glossario*)
 *  **Requisitos**
