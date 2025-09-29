@@ -1,5 +1,5 @@
 # Requisitos Não Funcionais (RNFs)
 
-* [RNF001 - Segurança da Conta](RequisitosNaoFuncionais/RNF/RF001)
-* [RNF002 - Upload de Arquivos](RequisitosNaoFuncionais/RNF/RF002)
-* [RNF003 - Compatibilidade de Navegadores](RequisitosNaoFuncionais/RNF/RF003)
+* [RNF001 - Segurança da Conta](RNF001-Segurança-da-Conta)
+* [RNF002 - Upload de Arquivos](RNF002-Upload-de-Arquivos)
+* [RNF003 - Compatibilidade de Navegadores]RF003-Compatibilidade-de-Navegadores)
